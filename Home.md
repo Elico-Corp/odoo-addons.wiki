@@ -1,1 +1,1 @@
-Welcome to the odoo-addons wiki!
+Welcome to the **odoo-addons** wiki!
